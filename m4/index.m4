@@ -12,5 +12,6 @@ CREATE_PAGE(`Home', `<h2>Music</h2>
 <li><a href="https://tech.loveholidays.com/optimising-load-testing-in-production-d5a280a8411f">Optimising load testing in production</a></li>
 <li><a href="https://tech.loveholidays.com/event-sourcing-at-loveholidays-fcec7557abd0">Event Sourcing at loveholidays</a></li>
 <li><a href="/articles/site-tech.html">The tech behind my website</a></li>
+<li><a href="/articles/systems-thinking-office-kitchen.html">Systems thinking the office kitchen</a></li>
 <li><a href="/old-articles.html">Old articles</a></li>
 </ul>')
